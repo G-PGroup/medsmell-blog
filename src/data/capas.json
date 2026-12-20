@@ -3,6 +3,10 @@
     "arquivo": "anosmia.webp",
     "alt": "Homem sentado à mesa de café da manhã aproximando xícara de café para cheirar com atenção e calma."
   },
+  "cacosmia": {
+    "arquivo": "cacosmia.webp",
+    "alt": "Homem abre uma janela de madeira para ventilar a cozinha, com uma caneca sobre a mesa."
+  },
   "fantosmia": {
     "arquivo": "fantosmia.webp",
     "alt": "Mulher em sala iluminada junto a uma cortina translúcida olhando pensativa para o alto com atenção aos aromas."
@@ -19,6 +23,10 @@
     "arquivo": "o-que-e-olfatometria.webp",
     "alt": "Profissional de saúde em consultório apresentando frasco de vidro âmbar aberto para teste olfatório a paciente adulto."
   },
+  "olfato-memoria-e-emocao": {
+    "arquivo": "olfato-memoria-e-emocao.webp",
+    "alt": "Mulher de casaco rosé sentada à mesa de madeira em sala iluminada sentindo com expressão serena o aroma de um bolo caseiro recém-assado."
+  },
   "parosmia": {
     "arquivo": "parosmia.webp",
     "alt": "Mulher em cozinha moderna segurando metade de um limão fresco cortado e avaliando seu aroma com atenção."
@@ -31,12 +39,24 @@
     "arquivo": "perda-de-olfato-em-criancas-e-jovens.webp",
     "alt": "Mãe e filha adolescente sorrindo juntas enquanto sentem o aroma de folhas frescas de manjericão."
   },
+  "perda-de-olfato-pos-covid-o-que-esperar": {
+    "arquivo": "perda-de-olfato-pos-covid-o-que-esperar.webp",
+    "alt": "Homem com suéter verde-acinzentado sentado à mesa de madeira em cozinha iluminada cheirando com calma um ramo fresco de hortelã."
+  },
   "rinossinusite-crônica": {
     "arquivo": "rinossinusite-cronica.webp",
     "alt": "Pessoa ao ar livre em bosque arborizado respirando profundamente com a mão no peito em contato com a natureza."
   },
+  "seguranca-em-casa-sem-olfato": {
+    "arquivo": "seguranca-em-casa-sem-olfato.webp",
+    "alt": "Mulher organizando alimentos em potes de vidro transparentes na bancada da cozinha, ao lado de temporizador mecânico e cooktop de indução."
+  },
   "sommelier": {
     "arquivo": "sommelier.webp",
     "alt": "Sommelier em adega com taça de cristal avaliando aromas de vinho em degustação técnica."
+  },
+  "treinamento-olfativo": {
+    "arquivo": "treinamento-olfativo.webp",
+    "alt": "Mulher sentada à mesa de madeira perto de janela iluminada cheirando uma rosa fresca, com limão, eucalipto, cravo e caderno fechado à frente."
   }
 }
